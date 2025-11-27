@@ -1,0 +1,14 @@
+/* =====================
+CSS: assets/qc-style.css
+===================== */
+
+.qc-wrap{max-width:480px;border:1px solid #eee;padding:16px;border-radius:8px;background:#fff;font-family:Arial,Helvetica,sans-serif}
+.qc-label{display:block;margin-bottom:6px;font-weight:600}
+.qc-input{width:95%;padding:8px;border:1px solid #ddd;border-radius:4px;margin-bottom:8px}
+.qc-meta{font-size:12px;color:#666;margin-bottom:8px}
+.qc-submit{background:#0073aa;color:#fff;border:none;padding:8px 12px;border-radius:4px;cursor:pointer}
+.qc-submit[disabled]{opacity:.6;cursor:not-allowed}
+.qc-message{padding:10px;background:#e6ffed;border:1px solid #b7f0c7;border-radius:4px;margin-bottom:8px}
+.qc-latest{margin-top:12px}
+.qc-entries{list-style:none;padding-left:0}
+.qc-entries li{padding:6px 0;border-bottom:1px solid #f1f1f1}
